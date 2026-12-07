@@ -3,9 +3,9 @@
 class ExchequerCli < Formula
   desc "Command-line client for Exchequer, a household ledger"
   homepage "https://github.com/honkeandpastrami/exchequer"
-  url "https://github.com/honkeandpastrami/exchequer/releases/download/v2.1.0/exchequer-python-2.1.0.tar.gz"
-  version "2.1.0"
-  sha256 "d613ab41a77d089a61eaa6e5f1ef0a490f997b6bf8cc613010b32e81d04c5019"
+  url "https://github.com/honkeandpastrami/exchequer/releases/download/v3.0.0/exchequer-python-3.0.0.tar.gz"
+  version "3.0.0"
+  sha256 "b0b56bdf4ce16c2ce39d06c4f74422156aa5c0e497a5427e340031608c5a2d2f"
   license "BSD-2-Clause"
 
   depends_on "uv" => :build
